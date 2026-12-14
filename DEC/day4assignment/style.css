@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.hex-col{
+    color: #ff0000;
+    background-color: #00ff00;
+    border: 1px solid #0000ff;
+}
+
+.rgb-col{
+    color: rgb(50, 168, 82);
+}
+.rgba-col{
+    background-color: rgba(199, 220, 11, 0.744);
+}
+ 
+#gradient-cercle{
+    height: 300px;
+    width: 300px;
+    background: radial-gradient(orange,red,#9C1974,#6028CF);
+}
+
+#gradient-col{
+    height: 400px;
+    width: 400px;
+    background: linear-gradient(130deg,#F0FEF0,#99F099,#20348D);
+}
+
+#gradient-conic{
+    height: 400px;
+    width: 400px;
+    background: conic-gradient(#FF0D01,#FDF001,#219201,#0200FB,#DA6FE0);
+}
+
+#container {
+    height: 500px;
+    width: 500px;
+    background-color: #00ff00;
+    background-image: url("./image1.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    overflow: auto;
+    background-attachment: local;
+    /* background-attachment: scroll; */
+    /* background-attachment: fixed; */
+}
+#container h1{
+    color: rgb(191, 212, 214);
+    text-align: center;
+    font-size: 100px;
+}
+#container p{
+    text-align: left;
+    color: aqua;
+}
